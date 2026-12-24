@@ -1,0 +1,4 @@
+For both scene.ply and scanned input (yrl.mp4):
+https://drive.google.com/drive/folders/1FndD-exdskucpemsiPm7KXkdF_Niv1Yy?usp=sharing
+
+Actual robot driving (drive.mp4) is included in gs.zip.
