@@ -1,6 +1,6 @@
-# CS 163: Deep Learning for Computer Vision. Professor Bolei Zhou.
+# CS 163: Deep Learning for Computer Vision
 
-Course projects and MiniProject work for CS 163.
+Course projects and MiniProject work for Professor Bolei Zhou's CS 163, Fall 2026.
 
 | Assignment | Score |
 | --- | ---: |
